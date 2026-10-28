@@ -1,0 +1,13 @@
+# Ignore large raw & processed data files (>100MB limit for GitHub)
+data/*.csv
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# System and OS files
+.DS_Store
+Thumbs.db
